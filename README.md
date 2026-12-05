@@ -1,93 +1,144 @@
 <div align="center">
-  <img src="assets/icon-192.png" width="100" alt="شعار دراهم">
-  <h1>دراهم | Darahim</h1>
-  <p><strong>مدير دراهمك</strong></p>
-  <p>تطبيق عربي لإدارة الأموال الشخصية، يعمل محلياً وبدون حسابات أو اشتراكات.</p>
-  <img alt="Version" src="https://img.shields.io/badge/version-3.6.3-065F46?style=flat-square">
-  <img alt="PWA" src="https://img.shields.io/badge/PWA-ready-34A57A?style=flat-square">
-  <img alt="Storage" src="https://img.shields.io/badge/storage-IndexedDB-065F46?style=flat-square">
+  <img src="assets/icon-192.png" width="100" alt="Darahim logo">
+  <h1>Darahim | دراهم</h1>
+  <p><strong>Your personal money manager.</strong></p>
+  <p>A simple, privacy-first personal finance app designed for Arabic-speaking users.</p>
+  <img src="https://img.shields.io/badge/version-3.6.3-065F46?style=flat-square" alt="Version 3.6.3">
+  <img src="https://img.shields.io/badge/PWA-ready-34A57A?style=flat-square" alt="PWA ready">
+  <img src="https://img.shields.io/badge/storage-IndexedDB-065F46?style=flat-square" alt="IndexedDB">
+  <img src="https://img.shields.io/badge/backend-not_required-64748B?style=flat-square" alt="No backend required">
 </div>
 
-## نظرة عامة
+## Overview
 
-دراهم يجمع المصروفات والدخل والمحافظ والادخار والتخطيط المالي في تجربة عربية بسيطة، مع رؤى بصرية وتقارير قابلة للتصدير. لا يحتاج التطبيق إلى خادم أو مفتاح API أو تسجيل دخول.
+Darahim brings everyday expenses, income, wallets, savings, and financial planning together in one easy-to-use application. It helps users understand their spending habits, manage commitments, and make sense of their finances without complicated accounting tools.
 
-## المزايا
+Built as a Progressive Web App (PWA), Darahim requires no account, subscription, backend server, or API key. Financial records are stored locally on the user's device.
 
-| القسم | الوظائف |
+## Features
+
+| Feature | Description |
 | :--- | :--- |
-| الرئيسية | الرصيد المتاح، آخر العمليات، ثلاثة اختصارات قابلة للتخصيص |
-| العمليات | تسجيل الدخل والصرف وتعديل السجل وتصفيته |
-| المحافظ | أرصدة مستقلة، تحويلات، ادخار ومطابقة الرصيد |
-| التخطيط | ميزانيات، أهداف، تسليف والتزامات شهرية |
-| الرؤى | رسوم بيانية، توقع الرصيد والملخص الذكي المحلي |
-| التقارير | بطاقة Spotlight بصيغة PNG، تقرير A4 للطباعة PDF، CSV |
-| الإعدادات | المظهر، حجم الخط، الأرقام، الحركات، النسخ الاحتياطي |
+| Dashboard | Available balance, recent transactions, and three customizable spending shortcuts. |
+| Transactions | Record, edit, categorize, and filter income and expenses. |
+| Wallets | Independent balances, wallet transfers, savings wallets, and balance reconciliation. |
+| Income | Multiple recurring income sources, linked wallets, and receipt confirmation. |
+| Financial planning | Category budgets, savings goals, lending and borrowing, and monthly commitments. |
+| Insights | Interactive charts, spending breakdowns, and balance forecasts. |
+| Smart Summary | Local analysis of spending patterns, recurring expenses, and financial changes. |
+| Report Studio | Shareable Spotlight PNG cards, detailed A4 print-to-PDF reports, and CSV exports. |
+| Customization | Light and dark themes, text size, numeral preferences, animation controls, and custom categories. |
+| Data management | JSON backup and restore, with an optional 60-day demo experience. |
 
-## تجربة التطبيق
+## Try the App
 
-عند فتحه لأول مرة، اختر **جرب مزايا التطبيق ببيانات وهمية** أسفل شاشة الترحيب. ينشئ التطبيق بيانات اختبار تغطي آخر 60 يوماً بحسب تاريخ الجهاز. لإنهاء التجربة، اضغط «إنهاء التجربة» في الرئيسية. هذه العملية تحذف بيانات التجربة فقط عندما تكون في وضع التجربة، لذا لا تستخدمه لتسجيل بيانات حقيقية.
+New users can select the demo option at the bottom of the welcome screen to explore Darahim with 60 days of generated sample financial data. The demo dates are based on the device's current date.
 
-يتوفر أيضاً ملف استعادة ثابت في `assets/demo-60days.json`، وهو عينة بتاريخ 5 ديسمبر 2026. يمكن استيراده من خيار استعادة البيانات، لكن الاستعادة تستبدل السجل الحالي بالكامل.
+To leave demo mode, select the end-demo option on the dashboard. Avoid recording real financial information while using the demo, as ending the session removes the demo data.
 
-## التشغيل المحلي
+A static sample backup is also available at [`assets/demo-60days.json`](assets/demo-60days.json), dated December 5, 2026. Importing a backup replaces the current records, so export your existing data first.
 
-```sh
+## Getting Started
+
+No npm installation or build step is required.
+
+1. Download or clone this repository.
+2. Open a terminal in the directory containing `index.html`.
+3. Start a local HTTP server:
+
+```bash
 python -m http.server 8000
 ```
 
-افتح `http://localhost:8000` من مجلد المشروع. لا تحتاج إلى npm أو خطوة بناء.
+4. Open [http://localhost:8000](http://localhost:8000) in your browser.
 
-## النشر على GitHub Pages
+## Deploy to GitHub Pages
 
-1. ارفع محتويات مجلد `darahim` إلى المستودع.
-2. من **Settings → Pages** اختر **Deploy from a branch**.
-3. اختر الفرع `main` والمجلد `/ (root)` ثم احفظ.
-4. افتح رابط Pages. لتثبيت التطبيق، استخدم خيار إضافة إلى الشاشة الرئيسية أو تثبيت التطبيق في المتصفح.
+1. Upload the project files to your GitHub repository, keeping `index.html` at the repository root.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose `main` and `/ (root)`, then click **Save**.
+5. Open the published GitHub Pages URL.
 
-## الخصوصية والتخزين
+On supported devices and browsers, use **Install app** or **Add to Home Screen** to install Darahim as a PWA.
 
-- تُخزَّن بياناتك المالية محلياً في IndexedDB، ولا تُرفع إلى GitHub أو خدمة سحابية.
-- الملخص الذكي محرك حسابي محلي يعتمد على سجلاتك، وليس نموذج ذكاء اصطناعي توليدياً.
-- قد يؤدي حذف بيانات المتصفح أو تغيير نطاق الاستضافة إلى فقدان إمكانية الوصول إلى السجل؛ احتفظ بنسخة JSON احتياطية.
-- التوقعات المالية تقديرات وليست ضمانات أو حدود صرف إلزامية.
-- تُحمَّل الخطوط والأيقونات من مزوديها الخارجيين عند توفر الاتصال؛ توجد بدائل محلية للعرض. لا ترسل هذه الطلبات سجلاتك المالية.
-- ملفات التقارير والنسخ الاحتياطية غير مشفرة؛ احفظها وشاركها بحذر.
+## Privacy & Data Storage
 
-## بنية المشروع
+Darahim is designed around local storage rather than cloud accounts.
+
+- Financial records are stored in IndexedDB and are not uploaded to GitHub or a cloud database.
+- The Smart Summary uses local calculations and rule-based analysis, not a generative AI model or external AI API.
+- Offline functionality is available after the application resources have been cached.
+- Clearing browser data or changing the hosting origin may make existing records inaccessible. Keep regular JSON backups.
+- Backups and exported reports are not encrypted. Store and share them carefully.
+- Fonts and icons may load from external providers when online; local display fallbacks are available. These resource requests do not include financial records.
+- Financial forecasts are estimates based on recorded transactions, not guarantees or mandatory spending limits.
+
+## Technology Stack
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- IndexedDB
+- Canvas API for report rendering
+- Service Worker and Web App Manifest
+
+## Project Structure
 
 ```text
-├── index.html           # هيكل التطبيق
-├── style.css            # الهوية والمظهر والاستجابة
-├── app.js               # الواجهات والمنطق المالي والتخزين
-├── demo.js              # مولد بيانات التجربة المحلية
-├── manifest.webmanifest # إعدادات PWA
-├── sw.js                # التخزين المؤقت والعمل دون إنترنت
-└── assets/              # الشعار والأيقونات وعينة الاستعادة
+.
+├── index.html              # Application shell
+├── style.css               # Visual identity and responsive styles
+├── app.js                  # UI, financial logic, and local storage
+├── demo.js                 # Local demo data generator
+├── manifest.webmanifest    # PWA configuration
+├── sw.js                   # Service worker and offline caching
+├── .nojekyll               # GitHub Pages configuration
+├── README.md
+└── assets/
+    ├── icon-192.png
+    ├── icon-512.png
+    ├── icon-dark.png
+    └── demo-60days.json
 ```
 
-## الإصدار 3.6.2
+## Release Notes
 
-- تخصيص ثلاثة اختصارات وتشغيلها من قسم مستقل في الإعدادات.
-- أنواع الالتزامات: الكهرباء، الماء، إنترنت، قسط، أخرى؛ تُرحّل التصنيفات القديمة دون حذف الالتزامات أو سجل السداد.
-- تجربة اختيارية ببيانات وهمية متجددة لآخر 60 يوماً.
-- تحديث معلومات التطبيق، مع الحفاظ على الملخص الذكي والتقارير والبيانات المحلية.
+### v3.6.3
 
-## المطور
+- Fixed Smart Summary layout and styling across screen sizes.
+- Improved backup restoration and demo entry on the welcome screen.
+- Refined final due-date placement on commitment cards.
+- Linked all three customizable spending shortcuts to existing expense categories.
 
-**رائد الزهراني — Raed AlZahrani**  
-[Rudyzhrani@gmail.com](mailto:Rudyzhrani@gmail.com)
+### v3.6.2
 
-### الأصول الخارجية
+- Added a dedicated settings section for three customizable spending shortcuts.
+- Updated monthly commitment types: electricity, water, internet, installment, and other.
+- Added the optional 60-day demo experience.
+- Updated application information and developer contact details.
 
-- [Tajawal](https://fonts.google.com/specimen/Tajawal) — Google Fonts.
+## Credits
+
+- [Tajawal](https://fonts.google.com/specimen/Tajawal) — Arabic typography, distributed through Google Fonts.
 - Uicons by [Flaticon](https://www.flaticon.com/uicons).
 
-لا يتضمن هذا المستودع ترخيصاً عاماً للكود ما لم يضفه مالك المشروع صراحةً.
+## Developer
 
-## الإصدار 3.6.3
+**Raed AlZahrani**  
+Design & Development  
+[Rudyzhrani@gmail.com](mailto:Rudyzhrani@gmail.com)
 
-- إصلاح تنسيق نافذة الملخص الذكي على الشاشات المختلفة.
-- تحسين ترتيب الاستعادة والتجربة في شاشة الترحيب.
-- إعادة ترتيب تاريخ آخر استحقاق في بطاقات الالتزامات.
-- ربط الاختصارات الثلاثة بفئات المصروفات الموجودة.
+## License
+
+No open-source license has been specified for the application code. Third-party assets remain subject to their respective licenses.
+
+---
+
+<div align="center">
+  <img src="assets/icon-192.png" width="36" alt="Darahim logo">
+  <br>
+  <strong>Darahim</strong>
+  <br>
+  Designed and developed by Raed AlZahrani.
+</div>
